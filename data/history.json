@@ -51323,5 +51323,1799 @@
         "source": "https://fred.stlouisfed.org/series/FYOINT"
       }
     ]
+  },
+  {
+    "version": "2.10.2",
+    "modelVersion": "momentum-1",
+    "fetchedAt": "2026-12-10T11:18:19.698Z",
+    "signature": "[[\"gdp\",\"2026-07-01\",2.2901993889926198,2.1915745328897174,\"ok\"],[\"production\",\"2026-10-01\",1.6593883857727532,0.9198571042076775,\"ok\"],[\"orders\",\"2026-10-01\",13.221980142087641,9.816496737830228,\"ok\"],[\"payrolls\",\"2026-11-01\",0.4796496033423914,0.3760916755010335,\"ok\"],[\"temp\",\"2026-11-01\",1.8089636990468394,1.1959892079088208,\"ok\"],[\"pce\",\"2026-10-01\",3.26111744583808,2.9953388254473134,\"ok\"],[\"cpi\",\"2026-09-01\",3.7172508442689933,3.463530729385411,\"ok\",\"2026-10-01\"],[\"wages\",\"2026-11-01\",2.972972972972987,3.1130529765155623,\"ok\"],[\"shelter\",\"2026-09-01\",3.2230618848913206,3.2579804858535732,\"ok\",\"2026-10-01\"],[\"loans\",\"2026-11-25\",7.66194874665902,7.575814463837349,\"ok\"],[\"nfci\",\"2026-12-04\",-0.422,-0.538,\"ok\"],[\"policy\",\"2026-11-01\",3.88,3.63,\"ok\"],[\"householdService\",\"2026-04-01\",11.111439,11.158929,\"stale\"],[\"lendingStandards\",\"2026-10-01\",1.7,0,\"ok\"],[\"governmentDebt\",\"2026-04-01\",121.18773,122.43805,\"stale\"],[\"liquidity\",\"2026-12-02\",3.1825199692643302,-3.6396239289684384,\"ok\"],[\"fiscalInterest\",\"2026-09-30\",25.168813845313174,23.222596271472774,\"ok\"]]|context:369bc4012c4e8a73|pressure:long-run-pressure-1|state:{\"method\":\"economic-state-2\",\"rules\":{\"activityAnchor\":0,\"inflationAnchor\":2,\"activityBuffer\":0.1,\"inflationBuffer\":0.2,\"maxPeriodGapMonths\":1,\"minBreadthInputs\":4,\"maxBreadthPeriodGapMonths\":2},\"activity\":{\"id\":\"activityState\",\"series\":\"CFNAIMA3\",\"name\":\"Activity relative to trend (CFNAI-MA3)\",\"frequency\":\"monthly\",\"unit\":\"index\",\"date\":\"2026-10-01\",\"value\":-0.05,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CFNAIMA3\"},\"inflation\":{\"id\":\"headlinePce\",\"series\":\"PCEPI\",\"name\":\"Headline PCE inflation\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":3.844588778464675,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCEPI\"},\"available\":true,\"periodGapMonths\":0,\"mixedPeriods\":false,\"inflationGap\":1.8445887784646748,\"regime\":{\"id\":\"below-above\",\"name\":\"Activity near trend · Inflation above 2%\",\"nearBoundary\":true,\"nearActivity\":true,\"nearInflation\":false},\"nowcast\":{\"series\":\"GDPNOW\",\"name\":\"Atlanta Fed GDPNow\",\"source\":\"https://fred.stlouisfed.org/series/GDPNOW\",\"value\":1.508,\"date\":\"2026-10-01\",\"unit\":\"% q/q annualised (SAAR)\",\"updatedAt\":\"2026-12-09T17:55:33.000Z\",\"updateBasis\":\"FRED series metadata last_updated; not an independently verified publisher release timestamp\",\"status\":\"ok\"},\"evidence\":[{\"name\":\"Quadrant anchors\",\"indicators\":[{\"id\":\"activityState\",\"series\":\"CFNAIMA3\",\"name\":\"Activity relative to trend (CFNAI-MA3)\",\"frequency\":\"monthly\",\"unit\":\"index\",\"date\":\"2026-10-01\",\"value\":-0.05,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CFNAIMA3\"},{\"id\":\"headlinePce\",\"series\":\"PCEPI\",\"name\":\"Headline PCE inflation\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":3.844588778464675,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCEPI\"}]},{\"name\":\"Output, income & demand\",\"indicators\":[{\"id\":\"gdp\",\"series\":\"GDPC1\",\"name\":\"Real GDP\",\"frequency\":\"quarterly\",\"unit\":\"% YoY\",\"date\":\"2026-07-01\",\"value\":2.2901993889926198,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/GDPC1\"},{\"id\":\"production\",\"series\":\"INDPRO\",\"name\":\"Industrial production\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":1.6593883857727532,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/INDPRO\"},{\"id\":\"realIncome\",\"series\":\"W875RX1\",\"name\":\"Real income excluding transfers\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":0.797787469418143,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/W875RX1\"},{\"id\":\"realConsumption\",\"series\":\"PCEC96\",\"name\":\"Real personal consumption\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":2.5036623522248336,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCEC96\"},{\"id\":\"realSales\",\"series\":\"CMRMTSPL\",\"name\":\"Real manufacturing & trade sales\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-09-01\",\"value\":3.2573342464497834,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CMRMTSPL\"}]},{\"name\":\"Labour market\",\"indicators\":[{\"id\":\"payrolls\",\"series\":\"PAYEMS\",\"name\":\"Nonfarm payrolls\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-11-01\",\"value\":0.4796496033423914,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PAYEMS\"},{\"id\":\"householdEmployment\",\"series\":\"CE16OV\",\"name\":\"Household-survey employment\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-11-01\",\"value\":-0.07510991695163227,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CE16OV\"},{\"id\":\"unemployment\",\"series\":\"UNRATE\",\"name\":\"Unemployment\",\"frequency\":\"monthly\",\"unit\":\"%\",\"date\":null,\"value\":null,\"status\":\"missing\",\"source\":\"https://fred.stlouisfed.org/series/UNRATE\"}]},{\"name\":\"Inflation & wages\",\"indicators\":[{\"id\":\"pce\",\"series\":\"PCEPILFE\",\"name\":\"Core PCE\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":3.26111744583808,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCEPILFE\"},{\"id\":\"trimmedPce\",\"series\":\"PCETRIM12M159SFRBDAL\",\"name\":\"Dallas Fed trimmed-mean PCE\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":2.37,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCETRIM12M159SFRBDAL\"},{\"id\":\"cpi\",\"series\":\"CPIAUCSL\",\"name\":\"Consumer prices\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-09-01\",\"latestSourceDate\":\"2026-10-01\",\"value\":3.7172508442689933,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CPIAUCSL\"},{\"id\":\"coreCpi\",\"series\":\"CPILFESL\",\"name\":\"Core CPI\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-09-01\",\"latestSourceDate\":\"2026-10-01\",\"value\":2.565840844021827,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CPILFESL\"},{\"id\":\"shelter\",\"series\":\"CUSR0000SAH1\",\"name\":\"Shelter CPI\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-09-01\",\"latestSourceDate\":\"2026-10-01\",\"value\":3.2230618848913206,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CUSR0000SAH1\"},{\"id\":\"wages\",\"series\":\"CES0500000003\",\"name\":\"Hourly earnings\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-11-01\",\"value\":2.972972972972987,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CES0500000003\"}]}],\"activityBreadth\":{\"available\":true,\"positive\":5,\"negative\":1,\"unchanged\":0,\"count\":6,\"total\":6,\"earliest\":\"2026-09-01\",\"latest\":\"2026-11-01\",\"indicators\":[{\"id\":\"production\",\"series\":\"INDPRO\",\"name\":\"Industrial production\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":1.6593883857727532,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/INDPRO\"},{\"id\":\"realIncome\",\"series\":\"W875RX1\",\"name\":\"Real income excluding transfers\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":0.797787469418143,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/W875RX1\"},{\"id\":\"realConsumption\",\"series\":\"PCEC96\",\"name\":\"Real personal consumption\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-10-01\",\"value\":2.5036623522248336,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PCEC96\"},{\"id\":\"realSales\",\"series\":\"CMRMTSPL\",\"name\":\"Real manufacturing & trade sales\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-09-01\",\"value\":3.2573342464497834,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CMRMTSPL\"},{\"id\":\"payrolls\",\"series\":\"PAYEMS\",\"name\":\"Nonfarm payrolls\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-11-01\",\"value\":0.4796496033423914,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/PAYEMS\"},{\"id\":\"householdEmployment\",\"series\":\"CE16OV\",\"name\":\"Household-survey employment\",\"frequency\":\"monthly\",\"unit\":\"% YoY\",\"date\":\"2026-11-01\",\"value\":-0.07510991695163227,\"status\":\"ok\",\"source\":\"https://fred.stlouisfed.org/series/CE16OV\"}]}}",
+    "growth": {
+      "coverage": 1,
+      "count": 5,
+      "total": 5,
+      "score": 0.4686452938014546
+    },
+    "inflation": {
+      "coverage": 1,
+      "count": 4,
+      "total": 4,
+      "score": 0.27640972481751397
+    },
+    "regime": {
+      "id": "overheating",
+      "name": "Growth ↑ · Inflation ↑"
+    },
+    "economicState": {
+      "method": "economic-state-2",
+      "rules": {
+        "activityAnchor": 0,
+        "inflationAnchor": 2,
+        "activityBuffer": 0.1,
+        "inflationBuffer": 0.2,
+        "maxPeriodGapMonths": 1,
+        "minBreadthInputs": 4,
+        "maxBreadthPeriodGapMonths": 2
+      },
+      "activity": {
+        "id": "activityState",
+        "series": "CFNAIMA3",
+        "name": "Activity relative to trend (CFNAI-MA3)",
+        "frequency": "monthly",
+        "unit": "index",
+        "date": "2026-10-01",
+        "value": -0.05,
+        "status": "ok",
+        "source": "https://fred.stlouisfed.org/series/CFNAIMA3"
+      },
+      "inflation": {
+        "id": "headlinePce",
+        "series": "PCEPI",
+        "name": "Headline PCE inflation",
+        "frequency": "monthly",
+        "unit": "% YoY",
+        "date": "2026-10-01",
+        "value": 3.844588778464675,
+        "status": "ok",
+        "source": "https://fred.stlouisfed.org/series/PCEPI"
+      },
+      "available": true,
+      "periodGapMonths": 0,
+      "mixedPeriods": false,
+      "inflationGap": 1.8445887784646748,
+      "regime": {
+        "id": "below-above",
+        "name": "Activity near trend · Inflation above 2%",
+        "nearBoundary": true,
+        "nearActivity": true,
+        "nearInflation": false
+      },
+      "nowcast": {
+        "series": "GDPNOW",
+        "name": "Atlanta Fed GDPNow",
+        "source": "https://fred.stlouisfed.org/series/GDPNOW",
+        "value": 1.508,
+        "date": "2026-10-01",
+        "unit": "% q/q annualised (SAAR)",
+        "updatedAt": "2026-12-09T17:55:33.000Z",
+        "updateBasis": "FRED series metadata last_updated; not an independently verified publisher release timestamp",
+        "status": "ok"
+      },
+      "evidence": [
+        {
+          "name": "Quadrant anchors",
+          "indicators": [
+            {
+              "id": "activityState",
+              "series": "CFNAIMA3",
+              "name": "Activity relative to trend (CFNAI-MA3)",
+              "frequency": "monthly",
+              "unit": "index",
+              "date": "2026-10-01",
+              "value": -0.05,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CFNAIMA3"
+            },
+            {
+              "id": "headlinePce",
+              "series": "PCEPI",
+              "name": "Headline PCE inflation",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 3.844588778464675,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/PCEPI"
+            }
+          ]
+        },
+        {
+          "name": "Output, income & demand",
+          "indicators": [
+            {
+              "id": "gdp",
+              "series": "GDPC1",
+              "name": "Real GDP",
+              "frequency": "quarterly",
+              "unit": "% YoY",
+              "date": "2026-07-01",
+              "value": 2.2901993889926198,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/GDPC1"
+            },
+            {
+              "id": "production",
+              "series": "INDPRO",
+              "name": "Industrial production",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 1.6593883857727532,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/INDPRO"
+            },
+            {
+              "id": "realIncome",
+              "series": "W875RX1",
+              "name": "Real income excluding transfers",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 0.797787469418143,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/W875RX1"
+            },
+            {
+              "id": "realConsumption",
+              "series": "PCEC96",
+              "name": "Real personal consumption",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 2.5036623522248336,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/PCEC96"
+            },
+            {
+              "id": "realSales",
+              "series": "CMRMTSPL",
+              "name": "Real manufacturing & trade sales",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-09-01",
+              "value": 3.2573342464497834,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CMRMTSPL"
+            }
+          ]
+        },
+        {
+          "name": "Labour market",
+          "indicators": [
+            {
+              "id": "payrolls",
+              "series": "PAYEMS",
+              "name": "Nonfarm payrolls",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-11-01",
+              "value": 0.4796496033423914,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/PAYEMS"
+            },
+            {
+              "id": "householdEmployment",
+              "series": "CE16OV",
+              "name": "Household-survey employment",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-11-01",
+              "value": -0.07510991695163227,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CE16OV"
+            },
+            {
+              "id": "unemployment",
+              "series": "UNRATE",
+              "name": "Unemployment",
+              "frequency": "monthly",
+              "unit": "%",
+              "date": null,
+              "value": null,
+              "status": "missing",
+              "source": "https://fred.stlouisfed.org/series/UNRATE"
+            }
+          ]
+        },
+        {
+          "name": "Inflation & wages",
+          "indicators": [
+            {
+              "id": "pce",
+              "series": "PCEPILFE",
+              "name": "Core PCE",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 3.26111744583808,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/PCEPILFE"
+            },
+            {
+              "id": "trimmedPce",
+              "series": "PCETRIM12M159SFRBDAL",
+              "name": "Dallas Fed trimmed-mean PCE",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-10-01",
+              "value": 2.37,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/PCETRIM12M159SFRBDAL"
+            },
+            {
+              "id": "cpi",
+              "series": "CPIAUCSL",
+              "name": "Consumer prices",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-09-01",
+              "latestSourceDate": "2026-10-01",
+              "value": 3.7172508442689933,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
+            },
+            {
+              "id": "coreCpi",
+              "series": "CPILFESL",
+              "name": "Core CPI",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-09-01",
+              "latestSourceDate": "2026-10-01",
+              "value": 2.565840844021827,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CPILFESL"
+            },
+            {
+              "id": "shelter",
+              "series": "CUSR0000SAH1",
+              "name": "Shelter CPI",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-09-01",
+              "latestSourceDate": "2026-10-01",
+              "value": 3.2230618848913206,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CUSR0000SAH1"
+            },
+            {
+              "id": "wages",
+              "series": "CES0500000003",
+              "name": "Hourly earnings",
+              "frequency": "monthly",
+              "unit": "% YoY",
+              "date": "2026-11-01",
+              "value": 2.972972972972987,
+              "status": "ok",
+              "source": "https://fred.stlouisfed.org/series/CES0500000003"
+            }
+          ]
+        }
+      ],
+      "activityBreadth": {
+        "available": true,
+        "positive": 5,
+        "negative": 1,
+        "unchanged": 0,
+        "count": 6,
+        "total": 6,
+        "earliest": "2026-09-01",
+        "latest": "2026-11-01",
+        "indicators": [
+          {
+            "id": "production",
+            "series": "INDPRO",
+            "name": "Industrial production",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-10-01",
+            "value": 1.6593883857727532,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/INDPRO"
+          },
+          {
+            "id": "realIncome",
+            "series": "W875RX1",
+            "name": "Real income excluding transfers",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-10-01",
+            "value": 0.797787469418143,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/W875RX1"
+          },
+          {
+            "id": "realConsumption",
+            "series": "PCEC96",
+            "name": "Real personal consumption",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-10-01",
+            "value": 2.5036623522248336,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/PCEC96"
+          },
+          {
+            "id": "realSales",
+            "series": "CMRMTSPL",
+            "name": "Real manufacturing & trade sales",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-09-01",
+            "value": 3.2573342464497834,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/CMRMTSPL"
+          },
+          {
+            "id": "payrolls",
+            "series": "PAYEMS",
+            "name": "Nonfarm payrolls",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-11-01",
+            "value": 0.4796496033423914,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/PAYEMS"
+          },
+          {
+            "id": "householdEmployment",
+            "series": "CE16OV",
+            "name": "Household-survey employment",
+            "frequency": "monthly",
+            "unit": "% YoY",
+            "date": "2026-11-01",
+            "value": -0.07510991695163227,
+            "status": "ok",
+            "source": "https://fred.stlouisfed.org/series/CE16OV"
+          }
+        ]
+      }
+    },
+    "pressure": {
+      "modelVersion": "long-run-pressure-1",
+      "format": "compact",
+      "scores": [
+        {
+          "years": 5,
+          "estimator": "standard",
+          "score": null,
+          "coverage": 0.7083333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.7083333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 46.18203344753135,
+              "coverage": 1,
+              "momentumZ": -0.7497072452970743,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.5,
+              "momentumZ": null,
+              "momentumCoverage": 0.5
+            },
+            {
+              "id": "financial",
+              "score": 41.19850477641483,
+              "coverage": 1,
+              "momentumZ": -0.1338281990943399,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "years": 5,
+          "estimator": "robust",
+          "score": null,
+          "coverage": 0.7083333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.7083333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 41.6506921108244,
+              "coverage": 1,
+              "momentumZ": -0.8486879170182821,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.5,
+              "momentumZ": null,
+              "momentumCoverage": 0.5
+            },
+            {
+              "id": "financial",
+              "score": 39.49545436820408,
+              "coverage": 1,
+              "momentumZ": -0.11717148536994254,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "years": 10,
+          "estimator": "standard",
+          "score": null,
+          "coverage": 0.7083333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.7083333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 45.54681908296506,
+              "coverage": 1,
+              "momentumZ": -0.15013037244579802,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.5,
+              "momentumZ": null,
+              "momentumCoverage": 0.5
+            },
+            {
+              "id": "financial",
+              "score": 46.13239138714297,
+              "coverage": 1,
+              "momentumZ": -0.07749251961559983,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "years": 10,
+          "estimator": "robust",
+          "score": null,
+          "coverage": 0.7083333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.7083333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 44.42754360558487,
+              "coverage": 1,
+              "momentumZ": -0.49073132713012135,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.5,
+              "momentumZ": null,
+              "momentumCoverage": 0.5
+            },
+            {
+              "id": "financial",
+              "score": 44.07063748261178,
+              "coverage": 1,
+              "momentumZ": -0.03692294094078444,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "years": 20,
+          "estimator": "standard",
+          "score": null,
+          "coverage": 0.5833333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.5833333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 45.20960993680243,
+              "coverage": 1,
+              "momentumZ": -0.17885773113921066,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.25,
+              "momentumZ": null,
+              "momentumCoverage": 0.25
+            },
+            {
+              "id": "financial",
+              "score": 43.26703653558642,
+              "coverage": 0.75,
+              "momentumZ": -0.11845211204878571,
+              "momentumCoverage": 0.75
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "years": 20,
+          "estimator": "robust",
+          "score": null,
+          "coverage": 0.5833333333333334,
+          "momentumZ": null,
+          "momentumCoverage": 0.5833333333333334,
+          "pillars": [
+            {
+              "id": "growth",
+              "score": 48.730421406999845,
+              "coverage": 1,
+              "momentumZ": -0.550103022312362,
+              "momentumCoverage": 1
+            },
+            {
+              "id": "inflation",
+              "score": null,
+              "coverage": 0.25,
+              "momentumZ": null,
+              "momentumCoverage": 0.25
+            },
+            {
+              "id": "financial",
+              "score": 46.907089678706356,
+              "coverage": 0.75,
+              "momentumZ": 0.07414013441614498,
+              "momentumCoverage": 0.75
+            },
+            {
+              "id": "debt",
+              "score": null,
+              "coverage": 0.3333333333333333,
+              "momentumZ": null,
+              "momentumCoverage": 0.3333333333333333
+            }
+          ]
+        }
+      ]
+    },
+    "context": [
+      {
+        "id": "gdp",
+        "date": "2026-07-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -0.5963579033262052,
+              -0.6390957742617277,
+              20,
+              20
+            ],
+            "momentum": [
+              0.3519317695713926,
+              0.4124928187931297,
+              55,
+              20
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              -0.08873270368239894,
+              -0.16670743395869395,
+              37.5,
+              40
+            ],
+            "momentum": [
+              0.029030249829634036,
+              -0.07592274599149712,
+              47.5,
+              40
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              0.1076327020624858,
+              -0.03116774011674551,
+              48.75,
+              80
+            ],
+            "momentum": [
+              0.05188374778636047,
+              0.15259148138640077,
+              52.5,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "id": "production",
+        "date": "2026-10-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.6794597139930868,
+              0.9439711197776837,
+              83.33333333333333,
+              60
+            ],
+            "momentum": [
+              0.756265522858657,
+              0.7186480243476767,
+              78.33333333333333,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.3092389450517948,
+              0.4978642790041217,
+              72.5,
+              120
+            ],
+            "momentum": [
+              0.15833316728817534,
+              0.5684217608903989,
+              70,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              0.29398962514900684,
+              0.1941363677309775,
+              57.083333333333336,
+              240
+            ],
+            "momentum": [
+              0.2215648618295091,
+              0.6210402701670157,
+              73.75,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "orders",
+        "date": "2026-10-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              1.2629515745676678,
+              1.8343323148884376,
+              85,
+              60
+            ],
+            "momentum": [
+              1.192821401683653,
+              1.4501362743151651,
+              88.33333333333333,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              1.0113479757791735,
+              1.584288120952478,
+              86.66666666666667,
+              120
+            ],
+            "momentum": [
+              0.45550167555288806,
+              0.8301357006032791,
+              78.33333333333333,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              1.0109175669048331,
+              1.3661141785858955,
+              85.41666666666667,
+              240
+            ],
+            "momentum": [
+              0.4822222602456144,
+              0.8498826987768875,
+              81.25,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "payrolls",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -0.8337387010536618,
+              -0.5725828135241291,
+              23.333333333333332,
+              60
+            ],
+            "momentum": [
+              0.9316485646027374,
+              1.4748345305982473,
+              90,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              -0.1664914682006838,
+              -0.8110004576384698,
+              22.5,
+              120
+            ],
+            "momentum": [
+              0.04332912155119253,
+              0.8911319976776274,
+              84.16666666666667,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              -0.12014581066471293,
+              -1.3055728574327465,
+              24.583333333333332,
+              240
+            ],
+            "momentum": [
+              0.0518257884864651,
+              0.691101680057646,
+              75.83333333333333,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "temp",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.6330752815597064,
+              0.9381675198724142,
+              80,
+              60
+            ],
+            "momentum": [
+              0.5158689677689319,
+              0.18732793703719164,
+              60,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.2705915261625966,
+              0.567292409965102,
+              73.33333333333333,
+              120
+            ],
+            "momentum": [
+              0.06445764800710004,
+              0.23988992247079866,
+              63.333333333333336,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              0.14472293550765822,
+              0.157363629132665,
+              57.083333333333336,
+              240
+            ],
+            "momentum": [
+              0.0867919973481042,
+              0.43589898117386006,
+              69.16666666666667,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pce",
+        "date": "2026-10-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -0.4713864206550495,
+              0.19581527720583788,
+              56.666666666666664,
+              60
+            ],
+            "momentum": [
+              0.7671405820269863,
+              1.009759237521772,
+              86.66666666666667,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.3524219215647651,
+              0.29275143199606074,
+              74.16666666666667,
+              120
+            ],
+            "momentum": [
+              0.5410770537237719,
+              0.997548344064841,
+              85,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              0.9306482945958746,
+              2.7253612779790477,
+              87.08333333333333,
+              240
+            ],
+            "momentum": [
+              0.7310634782040459,
+              1.1881993439497622,
+              85.83333333333333,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cpi",
+        "date": "2026-10-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              null,
+              null,
+              null,
+              59
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              58
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              null,
+              null,
+              null,
+              119
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              118
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              null,
+              null,
+              null,
+              239
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              238
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wages",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -1.8943766176515695,
+              -1.8941289228585987,
+              0,
+              60
+            ],
+            "momentum": [
+              -0.18085783551442086,
+              -0.22136257576477167,
+              45,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              -0.8855133989685847,
+              -0.8835055509758893,
+              19.166666666666668,
+              120
+            ],
+            "momentum": [
+              -0.1565429559419786,
+              -0.3222543995069302,
+              35.833333333333336,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              null,
+              null,
+              null,
+              236
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shelter",
+        "date": "2026-10-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              null,
+              null,
+              null,
+              59
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              58
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              null,
+              null,
+              null,
+              119
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              118
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              null,
+              null,
+              null,
+              239
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              238
+            ]
+          }
+        ]
+      },
+      {
+        "id": "loans",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.5944088733944143,
+              0.750921472329477,
+              76.66666666666667,
+              60
+            ],
+            "momentum": [
+              -0.1696682383622399,
+              -0.4005730874432654,
+              36.666666666666664,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.8492604524803936,
+              1.3412831161968504,
+              85,
+              120
+            ],
+            "momentum": [
+              0.0357510898688089,
+              -0.03146922184011366,
+              48.333333333333336,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              0.7067585047867136,
+              0.8638090816595982,
+              75.41666666666667,
+              240
+            ],
+            "momentum": [
+              0.0651343907087049,
+              -0.03532837181467042,
+              48.333333333333336,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nfci",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -0.23696915287056938,
+              -0.022735643577862775,
+              50,
+              60
+            ],
+            "momentum": [
+              1.285684809946743,
+              1.150031007165131,
+              93.33333333333333,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.22339543035672954,
+              0.7519660494164752,
+              70.83333333333333,
+              120
+            ],
+            "momentum": [
+              0.7912640422643861,
+              1.60931128576872,
+              92.5,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              -0.21315897307992723,
+              0.3070852238267425,
+              58.541666666666664,
+              240
+            ],
+            "momentum": [
+              0.358073431100678,
+              1.1714839506698767,
+              84.16666666666667,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "policy",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.03315684170240456,
+              -0.4336012025206684,
+              40,
+              60
+            ],
+            "momentum": [
+              0.1206764985000228,
+              0.8225497066787745,
+              70.83333333333333,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.7564837704869852,
+              0.6227490025852397,
+              70,
+              120
+            ],
+            "momentum": [
+              0.3459305959724937,
+              0.8225497066787745,
+              75.83333333333333,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              1.142280083160327,
+              7.11281164538955,
+              78.75,
+              240
+            ],
+            "momentum": [
+              0.6088685057550145,
+              5.620756328971627,
+              87.5,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "id": "householdService",
+        "date": "2026-04-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.7633568729651785,
+              0.5793696972326621,
+              70,
+              20
+            ],
+            "momentum": [
+              -0.7144580489485697,
+              -0.8536747276462411,
+              15,
+              20
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.0821161713360002,
+              -0.025778594908424855,
+              45,
+              40
+            ],
+            "momentum": [
+              -0.07842384494741735,
+              -0.4453031486746731,
+              22.5,
+              40
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              -0.6591247039868704,
+              -0.6631074463480201,
+              22.5,
+              80
+            ],
+            "momentum": [
+              0.0011960122102073624,
+              -0.2826655255892508,
+              38.75,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lendingStandards",
+        "date": "2026-07-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              -0.6008443510514827,
+              -0.5935518683394039,
+              22.5,
+              20
+            ],
+            "momentum": [
+              -0.7811359509468498,
+              -0.6951384357871033,
+              20,
+              20
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              -0.3950152114416084,
+              -0.3644975316363418,
+              37.5,
+              40
+            ],
+            "momentum": [
+              -0.5425714828075183,
+              -0.7500337245379739,
+              17.5,
+              40
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              -0.2920159457278029,
+              0,
+              50,
+              80
+            ],
+            "momentum": [
+              -0.6482953765383302,
+              -0.9843919192361121,
+              17.5,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "id": "governmentDebt",
+        "date": "2026-04-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              1.0070030389669138,
+              1.0077174746662783,
+              85,
+              20
+            ],
+            "momentum": [
+              -0.7390219401647079,
+              -0.9033903896804231,
+              25,
+              20
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              0.8338320396828623,
+              0.42514630099826173,
+              82.5,
+              40
+            ],
+            "momentum": [
+              -0.3762937294599296,
+              -0.9526229720887412,
+              22.5,
+              40
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              1.1268241272143413,
+              0.9219449820777341,
+              91.25,
+              80
+            ],
+            "momentum": [
+              -0.5901474189603926,
+              -1.2734846138557634,
+              13.75,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fiscalInterest",
+        "date": "2026-09-30",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              1.3997146616714053,
+              1.0588624163818148,
+              100,
+              5
+            ],
+            "momentum": [
+              0.13822947122195153,
+              0.37500749475651485,
+              60,
+              5
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              2.1905292875039324,
+              4.004108653845721,
+              100,
+              10
+            ],
+            "momentum": [
+              0.4394025485692664,
+              0.936039271691039,
+              80,
+              10
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              2.533751423500263,
+              2.4260725198471653,
+              100,
+              20
+            ],
+            "momentum": [
+              0.6583050737307606,
+              0.8721864329396181,
+              85,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "id": "liquidity",
+        "date": "2026-11-01",
+        "scores": [
+          {
+            "years": 5,
+            "level": [
+              0.6801364763439748,
+              1.1538819673842768,
+              88.33333333333333,
+              60
+            ],
+            "momentum": [
+              1.2095298937394927,
+              1.3241516003010632,
+              93.33333333333333,
+              60
+            ]
+          },
+          {
+            "years": 10,
+            "level": [
+              -0.09265416647958509,
+              0.4692324057564562,
+              72.5,
+              120
+            ],
+            "momentum": [
+              0.5229115480504581,
+              1.0384385468339974,
+              86.66666666666667,
+              120
+            ]
+          },
+          {
+            "years": 20,
+            "level": [
+              null,
+              null,
+              null,
+              148
+            ],
+            "momentum": [
+              null,
+              null,
+              null,
+              144
+            ]
+          }
+        ]
+      }
+    ],
+    "indicators": [
+      {
+        "id": "gdp",
+        "series": "GDPC1",
+        "name": "Real GDP",
+        "group": "growth",
+        "frequency": "quarterly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 1,
+        "scale": 0.75,
+        "maxAge": 130,
+        "value": 2.2901993889926198,
+        "previous": 2.1915745328897174,
+        "delta": 0.09862485610290239,
+        "date": "2026-07-01",
+        "status": "ok",
+        "score": 0.1314998081372032,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/GDPC1"
+      },
+      {
+        "id": "production",
+        "series": "INDPRO",
+        "name": "Industrial production",
+        "group": "growth",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 1,
+        "scale": 1,
+        "maxAge": 80,
+        "value": 1.6593883857727532,
+        "previous": 0.9198571042076775,
+        "delta": 0.7395312815650756,
+        "date": "2026-10-01",
+        "status": "ok",
+        "score": 0.7395312815650756,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/INDPRO"
+      },
+      {
+        "id": "orders",
+        "series": "AMTMNO",
+        "name": "Nominal manufacturing orders",
+        "group": "growth",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 0.8,
+        "scale": 2,
+        "maxAge": 100,
+        "value": 13.221980142087641,
+        "previous": 9.816496737830228,
+        "delta": 3.4054834042574136,
+        "date": "2026-10-01",
+        "status": "ok",
+        "score": 1,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/AMTMNO"
+      },
+      {
+        "id": "payrolls",
+        "series": "PAYEMS",
+        "name": "Nonfarm payrolls",
+        "group": "growth",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 1,
+        "scale": 0.5,
+        "maxAge": 80,
+        "value": 0.4796496033423914,
+        "previous": 0.3760916755010335,
+        "delta": 0.10355792784135787,
+        "date": "2026-11-01",
+        "status": "ok",
+        "score": 0.20711585568271573,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/PAYEMS"
+      },
+      {
+        "id": "temp",
+        "series": "TEMPHELPS",
+        "name": "Temporary employment",
+        "group": "growth",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 0.6,
+        "scale": 2,
+        "maxAge": 80,
+        "value": 1.8089636990468394,
+        "previous": 1.1959892079088208,
+        "delta": 0.6129744911380186,
+        "date": "2026-11-01",
+        "status": "ok",
+        "score": 0.3064872455690093,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/TEMPHELPS"
+      },
+      {
+        "id": "pce",
+        "series": "PCEPILFE",
+        "name": "Core PCE",
+        "group": "inflation",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 1.3,
+        "scale": 0.5,
+        "maxAge": 100,
+        "value": 3.26111744583808,
+        "previous": 2.9953388254473134,
+        "delta": 0.2657786203907664,
+        "date": "2026-10-01",
+        "status": "ok",
+        "score": 0.5315572407815328,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/PCEPILFE"
+      },
+      {
+        "id": "cpi",
+        "series": "CPIAUCSL",
+        "name": "Consumer prices",
+        "group": "inflation",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 1,
+        "scale": 0.5,
+        "maxAge": 80,
+        "value": 3.7172508442689933,
+        "previous": 3.463530729385411,
+        "delta": 0.25372011488358215,
+        "date": "2026-09-01",
+        "status": "ok",
+        "score": 0.5074402297671643,
+        "deltaMonths": 3,
+        "latestSourceDate": "2026-10-01",
+        "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
+      },
+      {
+        "id": "wages",
+        "series": "CES0500000003",
+        "name": "Hourly earnings",
+        "group": "inflation",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 0.7,
+        "scale": 0.5,
+        "maxAge": 80,
+        "value": 2.972972972972987,
+        "previous": 3.1130529765155623,
+        "delta": -0.14008000354257533,
+        "date": "2026-11-01",
+        "status": "ok",
+        "score": -0.28016000708515065,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/CES0500000003"
+      },
+      {
+        "id": "shelter",
+        "series": "CUSR0000SAH1",
+        "name": "Shelter CPI",
+        "group": "inflation",
+        "frequency": "monthly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "weight": 0.5,
+        "scale": 0.5,
+        "maxAge": 80,
+        "value": 3.2230618848913206,
+        "previous": 3.2579804858535732,
+        "delta": -0.03491860096225263,
+        "date": "2026-09-01",
+        "status": "ok",
+        "score": -0.06983720192450527,
+        "deltaMonths": 3,
+        "latestSourceDate": "2026-10-01",
+        "source": "https://fred.stlouisfed.org/series/CUSR0000SAH1"
+      },
+      {
+        "id": "loans",
+        "series": "TOTLL",
+        "name": "Bank lending",
+        "group": "credit",
+        "frequency": "weekly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "maxAge": 28,
+        "value": 7.66194874665902,
+        "previous": 7.575814463837349,
+        "delta": 0.08613428282167046,
+        "date": "2026-11-25",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/TOTLL"
+      },
+      {
+        "id": "nfci",
+        "series": "NFCI",
+        "name": "Financial conditions",
+        "group": "credit",
+        "frequency": "weekly",
+        "transform": "level",
+        "unit": "index",
+        "maxAge": 28,
+        "value": -0.422,
+        "previous": -0.538,
+        "delta": 0.11600000000000005,
+        "date": "2026-12-04",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/NFCI"
+      },
+      {
+        "id": "policy",
+        "series": "FEDFUNDS",
+        "name": "Fed funds rate",
+        "group": "credit",
+        "frequency": "monthly",
+        "transform": "level",
+        "unit": "%",
+        "maxAge": 80,
+        "value": 3.88,
+        "previous": 3.63,
+        "delta": 0.25,
+        "date": "2026-11-01",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/FEDFUNDS"
+      },
+      {
+        "id": "householdService",
+        "series": "TDSP",
+        "name": "Household debt service / disposable income",
+        "group": "debt",
+        "frequency": "quarterly",
+        "transform": "level",
+        "unit": "%",
+        "maxAge": 160,
+        "note": "Required household debt payments as a share of disposable personal income.",
+        "value": 11.111439,
+        "previous": 11.158929,
+        "delta": -0.04748999999999981,
+        "date": "2026-04-01",
+        "status": "stale",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/TDSP"
+      },
+      {
+        "id": "lendingStandards",
+        "series": "DRTSCILM",
+        "name": "Banks tightening business lending standards",
+        "group": "debt",
+        "frequency": "quarterly",
+        "transform": "level",
+        "unit": "net %",
+        "maxAge": 130,
+        "note": "Net share tightening C&I standards for large and middle-market firms. Positive = net tightening; negative = net easing.",
+        "value": 1.7,
+        "previous": 0,
+        "delta": 1.7,
+        "date": "2026-10-01",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/DRTSCILM"
+      },
+      {
+        "id": "governmentDebt",
+        "series": "GFDEGDQ188S",
+        "name": "Gross federal debt / GDP",
+        "group": "debt",
+        "frequency": "quarterly",
+        "transform": "level",
+        "unit": "% GDP",
+        "maxAge": 160,
+        "note": "Gross federal debt, including intragovernmental holdings. A debt ratio, not a default probability.",
+        "value": 121.18773,
+        "previous": 122.43805,
+        "delta": -1.250320000000002,
+        "date": "2026-04-01",
+        "status": "stale",
+        "score": null,
+        "deltaMonths": 3,
+        "source": "https://fred.stlouisfed.org/series/GFDEGDQ188S"
+      },
+      {
+        "id": "liquidity",
+        "series": "WALCL",
+        "name": "Fed net liquidity proxy",
+        "group": "credit",
+        "frequency": "weekly",
+        "transform": "yoy",
+        "unit": "% YoY",
+        "maxAge": 28,
+        "value": 3.1825199692643302,
+        "previous": -3.6396239289684384,
+        "delta": 6.822143898232769,
+        "date": "2026-12-02",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 3,
+        "level": 5774.197,
+        "note": "(WALCL − WTREGEN) / 1000 − RRPONTSYD; USD billions. Weekly TGA average, Wednesday assets and aligned daily RRP: an approximate balance-sheet proxy.",
+        "source": "https://fred.stlouisfed.org/series/WALCL"
+      },
+      {
+        "id": "fiscalInterest",
+        "series": "FYOINT",
+        "name": "Federal interest outlays / receipts",
+        "group": "debt",
+        "frequency": "annual",
+        "transform": "level",
+        "unit": "% receipts",
+        "maxAge": 550,
+        "note": "100 × FYOINT / FYFR, matching fiscal-year end dates. Annual data; the change is over one year.",
+        "value": 25.168813845313174,
+        "previous": 23.222596271472774,
+        "delta": 1.9462175738404,
+        "date": "2026-09-30",
+        "status": "ok",
+        "score": null,
+        "deltaMonths": 12,
+        "source": "https://fred.stlouisfed.org/series/FYOINT"
+      }
+    ]
   }
 ]
